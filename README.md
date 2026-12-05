@@ -1,4 +1,4 @@
-# Hriday Chandna | Investment portfolio
+# Hriday Chandna | Investment and Strategy
 
 A selection of my work in investment research, financial modelling and strategy. The links below open the original project files. For Excel models, download the workbook to explore the assumptions and formulas.
 
