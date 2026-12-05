@@ -1,2 +1,42 @@
-# investment-portfolio
-Investment memos, financial models, sector research, pitch decks and case competitions by Hriday Chandna.
+# Hriday Chandna | Investment portfolio
+
+A selection of my work in investment research, financial modelling and strategy. The links below open the original project files. For Excel models, download the workbook to explore the assumptions and formulas.
+
+## Investment Memos
+
+* [Outstrip](Investment%20Memos/Outstrip_Memo.pdf) · PDF
+* [PetroBot](Investment%20Memos/PetroBot_Memo.pdf) · PDF
+* [Project Glow](Investment%20Memos/Project_Glow.pdf) · PDF
+
+## Financial Models
+
+* [Apple trading comparables](Financial%20Models/Comps_Trading_Multiples_Apple.xlsx) · XLSX
+* [Fortis Healthcare valuation](Financial%20Models/Fortis_Healthcare_Valuation_Model.xlsx) · XLSX
+* [Honasa Series F valuation](Financial%20Models/Honasa_SeriesF_VC_Valuation.xlsx) · XLSX
+* [Page Industries leveraged buyout](Financial%20Models/Page_Industries_LBO.xlsx) · XLSX
+* [DMart credit analysis using Altman’s Z-score](Financial%20Models/Altman's_Z_Score_Dmart.pdf) · PDF
+
+## Sectoral Theses
+
+* [India deep tech, 2026](Sectoral%20Theses/India_DeepTech_Thesis_2026.pdf) · PDF
+* [Physical AI in India, 2026](Sectoral%20Theses/India_Physical_AI_Thesis_2026.pdf) · PDF
+
+## Pitch Decks
+
+* [India’s semaglutide market](Pitch%20Decks/Indias_Semaglutide_Market.pdf) · PDF
+* [Migrant portability strategy](Pitch%20Decks/Migrant_Portability_Strategy.pdf) · PDF
+* [Outstrip due diligence](Pitch%20Decks/Outstrip_Diligence_Deck.pdf) · PDF
+* [Outstrip competitive landscape](Pitch%20Decks/Outstrip_Competitive_Landscape.pdf) · PDF
+
+## Case Competitions
+
+* [Medulance · SSCBS](Case%20Competitions/Pitch%20Deck%20-%20Medulance%2C%20Shaheed%20Sukhdev%20College%20of%20Business%20Studies.pdf) · PDF
+* [Technology M&A · IIT Delhi](Case%20Competitions/Pitch%20Deck%20-%20Technology%20M%26A%2C%20IIT%20Delhi.pdf) · PDF
+* [Six Sigma · FMS Delhi](Case%20Competitions/Pitch%20Deck%20-%20Six%20Sigma%2C%20FMS%20Delhi.pdf) · PDF
+* [GMCC 2025 · Melbourne Microfinance Institution](Case%20Competitions/Pitch%20Deck%20-%20GMCC%20'25%2C%20Melbourne%20Microfinance%20Institution.pdf) · PDF
+* [GMCC 2026 · Melbourne Microfinance Institution](Case%20Competitions/Pitch%20Deck%20-%20GMCC%20'26%2C%20Melbourne%20Microfinance%20Institution.pdf) · PDF
+* [Occura · IIT Bombay](Case%20Competitions/Pitch%20Deck%20-%20Occura%2C%20IIT%20Bombay.pdf) · PDF
+* [Asset management · IIM Ahmedabad](Case%20Competitions/Pitch%20Deck%20-%20Asset%20Management%2C%20IIM%20A.pdf) · PDF
+* [Smart homes · IIT Bombay](Case%20Competitions/Pitch%20Deck%20-%20Smart%20Homes%2C%20IIT%20Bombay.pdf) · PDF
+* [Lab-grown diamonds · SSCBS](Case%20Competitions/Pitch%20Deck%20-%20Lab%20Grown%20Diamonds%2C%20Shaheed%20Sukhdev%20College%20of%20Business%20Studies.pdf) · PDF
+* [Ditto Insurance · DTU](Case%20Competitions/Pitch%20Deck%20-%20Ditto%20Insurance%2C%20DTU%20Delhi.pdf) · PDF
