@@ -27,6 +27,9 @@ A selection of my work in investment research, financial modelling and strategy.
 * [Migrant portability strategy](Pitch%20Decks/Migrant_Portability_Strategy.pdf) · PDF
 * [Outstrip due diligence](Pitch%20Decks/Outstrip_Diligence_Deck.pdf) · PDF
 * [Outstrip competitive landscape](Pitch%20Decks/Outstrip_Competitive_Landscape.pdf) · PDF
+* [Pyramid Technoplast information memorandum](Pitch%20Decks/Pyramid_Technoplast_Information_Memorandum.pdf) · PDF
+* [Pyramid Technoplast peer comparison and valuation](Pitch%20Decks/Pyramid_Technoplast_Peer_Comparison_%26_Valuation.pdf) · PDF
+* [Pyramid Technoplast potential buyer profiles](Pitch%20Decks/Pyramid_Technoplast_Potential_Buyer_Profiles.pdf) · PDF
 
 ## Case Competitions
 
