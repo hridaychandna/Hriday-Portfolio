@@ -19,6 +19,7 @@ A selection of my work in investment research, financial modelling and strategy.
 ## Sectoral Theses
 
 * [India deep tech, 2026](Sectoral%20Theses/India_DeepTech_Thesis_2026.pdf) · PDF
+* [India’s fibre supplement market, 2026](Sectoral%20Theses/India_Fibre_Supplements_Thesis_2026.pdf) · PDF
 * [Physical AI in India, 2026](Sectoral%20Theses/India_Physical_AI_Thesis_2026.pdf) · PDF
 
 ## Pitch Decks
