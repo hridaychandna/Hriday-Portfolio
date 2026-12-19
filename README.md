@@ -18,6 +18,7 @@ A selection of my work in investment research, financial modelling and strategy.
 
 ## Sectoral Theses
 
+* [India’s wet cat food market, 2026](Sectoral%20Theses/India_Cat_Nutrition_Thesis_2026.pdf) · PDF
 * [AI and hospital revenue cycle management in India, 2026](Sectoral%20Theses/AI_%26_Healthcare_RCM_India_2026.pdf) · PDF
 * [India’s room air conditioner supply chain, 2026](Sectoral%20Theses/The_AC_Parts_Race_India_2026.pdf) · PDF
 * [India’s fibre supplement market, 2026](Sectoral%20Theses/India_Fibre_Supplements_Thesis_2026.pdf) · PDF
