@@ -18,6 +18,7 @@ A selection of my work in investment research, financial modelling and strategy.
 
 ## Sectoral Theses
 
+* [B2B AI and software in India, 2026](Sectoral%20Theses/B2B_AI_India_Thesis.pdf) · PDF
 * [India’s wet cat food market, 2026](Sectoral%20Theses/India_Cat_Nutrition_Thesis_2026.pdf) · PDF
 * [AI and hospital revenue cycle management in India, 2026](Sectoral%20Theses/AI_%26_Healthcare_RCM_India_2026.pdf) · PDF
 * [India’s room air conditioner supply chain, 2026](Sectoral%20Theses/The_AC_Parts_Race_India_2026.pdf) · PDF
