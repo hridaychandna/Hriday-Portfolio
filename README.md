@@ -46,3 +46,8 @@ A selection of my work in investment research, financial modelling and strategy.
 * [Smart homes · IIT Bombay](Case%20Competitions/Pitch%20Deck%20-%20Smart%20Homes%2C%20IIT%20Bombay.pdf) · PDF
 * [Lab-grown diamonds · SSCBS](Case%20Competitions/Pitch%20Deck%20-%20Lab%20Grown%20Diamonds%2C%20Shaheed%20Sukhdev%20College%20of%20Business%20Studies.pdf) · PDF
 * [Ditto Insurance · DTU](Case%20Competitions/Pitch%20Deck%20-%20Ditto%20Insurance%2C%20DTU%20Delhi.pdf) · PDF
+
+## AI Projects
+
+* [Jarvis, a voice assistant for Windows](AI%20Projects/Hriday-Chandna-Jarvis-Vid.mp4) · MP4 · [Watch on Drive](https://drive.google.com/file/d/1PUeumGpk8ZoTNUxfwSzEBvn9hjeI8YDf/view?usp=drivesdk)
+* [Multi-agent orchestration for market research](AI%20Projects/Hriday-Chandna-Orchestration-Vid.mp4) · MP4 · [Watch on Drive](https://drive.google.com/file/d/1QX8L_QrTQw5eTF-zBi09vwqWcnAaAUPW/view?usp=drivesdk)
